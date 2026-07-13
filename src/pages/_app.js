@@ -1,13 +1,7 @@
+import { globalStyles } from '@/shared/styles/globalStyles';
 
-import { GlobalStyles } from "@/styles/global.js"
+globalStyles();
 
-
-GlobalStyles();
 export default function App({ Component, pageProps }) {
-  return(
-    <>
-      <Component {...pageProps} />
-    </>
-
-  )
+  return <Component {...pageProps} />;
 }
