@@ -4,6 +4,9 @@ Remote htop for the browser: a cyber-styled system monitor for hardware, operati
 
 SystemInfor is a Next.js portfolio project that turns local machine telemetry into a responsive web cockpit. It reads live data from the host with `systeminformation`, exposes a small API contract and renders a Matrix/lime-code dashboard built with Stitches and D3.js.
 
+![tela sisteminfo](./i2.png)
+
+![tela sisteminfo](./i3.png)
 ## Highlights
 
 - Live CPU load, clock, temperature and per-core activity.
@@ -103,6 +106,8 @@ Returns:
 }
 ```
 
+![tela sisteminfo](./i4.png)
+
 If live data cannot be collected, the endpoint responds with `source: "sample"` and serves the bundled `systemInfo.json` snapshot.
 
 ## D3 Visualizations
@@ -118,3 +123,6 @@ If live data cannot be collected, the endpoint responds with `source: "sample"` 
 SystemInfor is currently a read-only monitoring interface. It does not kill processes, execute shell commands, alter system settings or expose remote administrative actions.
 
 The intended product direction is a browser-based task manager and hardware monitor that can later grow into authenticated remote monitoring.
+
+
+![tela sisteminfo](./i5.png)
